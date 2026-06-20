@@ -1,0 +1,72 @@
+.tasks-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  margin: -2rem -2rem 2rem -2rem;
+}
+
+.tasks-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.tasks-header p {
+  margin: 0.5rem 0 0 0;
+}
+
+.btn-add-task {
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  min-height: 200px;
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease;
+}
+
+.tasks-list.dragging-over {
+  background-color: #e9ecef;
+}
+
+.dragging {
+  opacity: 0.5;
+  background-color: #fff;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .tasks-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .tasks-header h1 {
+    font-size: 2rem;
+  }
+
+  .btn-add-task {
+    width: 100%;
+  }
+}
